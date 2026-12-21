@@ -136,6 +136,8 @@ export {
   checkQueryComplexity,
   paginatedFieldCost,
   DEFAULT_FIELD_COST,
+  DEFAULT_MAX_ALIASES,
+  countGraphQLAliases,
   type QueryNode,
   type FieldCostEstimator,
   type QueryComplexityConfig,
